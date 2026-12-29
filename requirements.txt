@@ -1,0 +1,4 @@
+PySide6>=6.10,<7
+numpy>=2.3,<3
+Pillow>=12,<14
+matplotlib>=3.10,<4
